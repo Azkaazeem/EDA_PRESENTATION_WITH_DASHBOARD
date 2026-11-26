@@ -323,3 +323,12 @@ with f2:
         <p style='color:#CCCCCC; font-size:0.86rem; margin:6px 0 0 0;'><strong>Produce Limited Docuseries:</strong> Reallocating capital toward 3–5 episode documentary series combines high format retention with top genre ratings.</p>
     </div>
     """, unsafe_allow_html=True)
+
+# -------------------------------------------------------------
+# 11. FOOTER
+# -------------------------------------------------------------
+st.markdown("""
+<div style='text-align:center; color:#555555; font-size:0.75rem; letter-spacing:1.2px; margin-top:45px; margin-bottom:20px; border-top:1px solid #1A1A1A; padding-top:16px;'>
+    NETFLIX INTELLIGENCE DASHBOARD • DEVELOPED BY AZKA AZEEM • AI & DATA SCIENCE
+</div>
+""", unsafe_allow_html=True)
