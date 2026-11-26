@@ -43,6 +43,14 @@ st.markdown("""
         border-left: 3px solid #E50914;
         padding-left: 10px;
     }
+
+    /* Tighten bottom space */
+    .block-container {
+        padding-bottom: 1.5rem !important;
+    }
+    footer {
+        display: none !important;
+    }
 </style>
 """, unsafe_allow_html=True)
 
@@ -328,7 +336,7 @@ with f2:
 # 11. FOOTER
 # -------------------------------------------------------------
 st.markdown("""
-<div style='text-align:center; color:#555555; font-size:0.75rem; letter-spacing:1.2px; margin-top:45px; margin-bottom:20px; border-top:1px solid #1A1A1A; padding-top:16px;'>
+<div style='text-align:center; color:#555555; font-size:0.75rem; letter-spacing:1.2px; margin-top:16px; margin-bottom:0px; border-top:1px solid #1A1A1A; padding-top:10px;'>
     NETFLIX INTELLIGENCE DASHBOARD • DEVELOPED BY AZKA AZEEM • AI & DATA SCIENCE
 </div>
 """, unsafe_allow_html=True)
