@@ -1,4 +1,4 @@
-<!-- # 🎬 Netflix Content & Rating Trends: Exploratory Data Analysis & Streamlit Dashboard
+# 🎬 Netflix Content & Rating Trends: Exploratory Data Analysis & Streamlit Dashboard
 
 An end-to-end data science project analyzing **5,850 movies and TV shows** on Netflix. This repository features a comprehensive Jupyter Notebook for exploratory data analysis (EDA), data cleaning, statistical evaluations, and an interactive **Streamlit Dashboard** deployed to the web.
 
@@ -120,7 +120,7 @@ An end-to-end data science project analyzing **5,850 movies and TV shows** on Ne
 
 ## 👩‍💻 Author
 - **Azka Azeem**
-- AI & Data Science Student -->
+- AI & Data Science Student
 
 
 
@@ -141,8 +141,23 @@ An end-to-end data science project analyzing **5,850 movies and TV shows** on Ne
 
 
 
+<!-- ------------------------------------------------------------------------------------------------------------------------------------------------------ -->
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- 
 
 # Data Science Project Guidelines (Roman Urdu + English Mix)
 
@@ -274,4 +289,4 @@ Total **12 se 15 slides** honi chahiye:
 - Agar dashboard ka link open na hua to dashboard ke **zero marks** milenge.
 ```eof
 
-Ye aapki complete guidelines Roman Urdu aur English mix mein tayyar hain. Agar aapko dataset select karne ya kisi step mein mazeed madad chahiye ho to zaroor batayein!
+Ye aapki complete guidelines Roman Urdu aur English mix mein tayyar hain. Agar aapko dataset select karne ya kisi step mein mazeed madad chahiye ho to zaroor batayein! -->

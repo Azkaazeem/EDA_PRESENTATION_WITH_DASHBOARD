@@ -2,12 +2,12 @@ import streamlit as st
 import pandas as pd
 import numpy as np
 import plotly.express as px
-import ast
+import ast # Python's built-in module (Abstract Syntax Trees)
 
 # -------------------------------------------------------------
 # 1. PAGE SETUP & MINIMAL DARK CSS (Pitch Black & Netflix Red)
 # -------------------------------------------------------------
-st.set_page_config(page_title="Netflix Analytics", layout="wide")
+st.set_page_config(page_title="Netflix Analytics Dashboard", page_icon="./logo.jpg", layout="wide")
 
 st.markdown("""
 <style>
@@ -91,7 +91,7 @@ st.sidebar.write("")
 format_opt = st.sidebar.selectbox("Content Format", ["All Formats", "MOVIE", "SHOW"])
 
 min_yr, max_yr = int(df_master["release_year"].min()), int(df_master["release_year"].max())
-selected_years = st.sidebar.slider("Release Timeline", min_yr, max_yr, (2000, max_yr))
+selected_years = st.sidebar.slider("Release Timeline", min_yr, max_yr, (1945, max_yr))
 
 genre_list = sorted([g for g in df_master["primary_genre"].unique() if g != "Unknown"])
 selected_genres = st.sidebar.multiselect("Primary Genres", genre_list, default=[])
